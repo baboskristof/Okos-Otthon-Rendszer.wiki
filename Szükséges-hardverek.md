@@ -12,7 +12,8 @@ Hátrányai:
 * Hűtés nélkül gyorsan túlmelegedik
 
 ## Arduino fejegység
-A slave Arduinok és a Raspberry Pi között ez adja az interfacet. Emiatt fontos, hogy egy robosztus, akár több HC-12 modullal kommunikáló mikrokontrollert használjunk fel, ez esetben egy Arduino Mega-t.
+A slave Arduinok és a Raspberry Pi között ez adja az interfacet. Emiatt fontos, hogy egy robosztus, akár több HC-12 modullal kommunikáló mikrokontrollert használjunk fel, ez esetben egy Arduino Mega-t.  
+**FONTOS:** Ha a HC-12 nem az Arduino Vcc pinjéből kap áramot, akkor össze kell kötni a táp és az Arduino **GND** pinjeit!
 
 ## Irányítható modulok
-Bár a projektben csak egy ilyen modult készítettem el (HC-12 modulok hiányában), elméletben bármennyit fel lehet használni. A modul összetevői egy **Arduino Nano**, egy **HC-12 transciver** és bármilyen opcionális eszköz, pl. relé, LED szalag, servo motor.
+Bár a projektben csak egy ilyen modult készítettem el (HC-12 modulok hiányában), elméletben bármennyit fel lehet használni. A modul összetevői egy **Arduino Nano**, egy **HC-12 transciver** és bármilyen opcionális eszköz, pl. relé, LED szalag, servo motor.  
