@@ -6,6 +6,9 @@ A rendszer vezérlőegysége a **Raspberry Pi** és az **Arduino Mega**. Az utó
 A rendszer moduljait az Arduino Nanok és azok kiegészítői alkotják. Ezeknek a tápellátásáról gondoskodni kell. A **mini USB csatlakozó** használata ajánlott, amelyet USB A-n keresztül akár egy számítógépbe, akár egy hálózati adapterbe tudunk kötni. Ez automatikusan csatlakozik másodperceken belül a fejegységhez, és vezérelni tudjuk a kiegészítőket, pl. a relét.  
   
 Kiegészítők:
-* Relé: 
-* LED szalag:
-* Hőmérséklet szenzor:
+* Relé: A relé szabad oldalára tetszőleges eszközt köthetünk 250V 10A-ig. A kapcsolandó eszköz negatív kábelét megszakítva az egyik felét a COM-ba (középső), másik felét pedig az NO/NC-be rögzítsük attól függően, hogy alap állapotban szeretnénk, hogy folyjon áram, vagy sem. (Az NO javasolt, ilyenkor a jel hatására kapcsol be az eszköz.)
+* LED szalag: Nagyobb tejesítményű LED szalagnál külön tápellátást kell biztosítani. Ezen kívül fontos odafigyelni, hogy az Arduino 5V-os feszültséget ad le, és sok LED 12V-os!
+* Hőmérséklet szenzor: A megadott pin-be csatlakoztatás után automatikusan működik.
+
+## A programmal működő kapcsolási rajz
+
