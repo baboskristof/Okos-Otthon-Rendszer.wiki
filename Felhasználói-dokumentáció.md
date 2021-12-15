@@ -1,1 +1,11 @@
 # Hardver előkészítése
+## Fejegység, Raspberry Pi
+A rendszer vezérlőegysége a **Raspberry Pi** és az **Arduino Mega**. Az utóbbi a Pi USB portjából kap áramellátást, így csak a Raspberryt kell csatlakoztatni a hálózatra egy arra alkalmas (5V 2.4A micro USB) **táp** segítségével. Ez után a Raspberryt Ethernet (RJ-45) kábelen keresztül tudjuk csatlakoztatni a routerünkhöz. Más teendőnk nincs vele, egy percen belül elindul automatikusan a webszerver a számítógépen.
+
+## Modulok
+A rendszer moduljait az Arduino Nanok és azok kiegészítői alkotják. Ezeknek a tápellátásáról gondoskodni kell. A **mini USB csatlakozó** használata ajánlott, amelyet USB A-n keresztül akár egy számítógépbe, akár egy hálózati adapterbe tudunk kötni. Ez automatikusan csatlakozik másodperceken belül a fejegységhez, és vezérelni tudjuk a kiegészítőket, pl. a relét.  
+  
+Kiegészítők:
+* Relé: 
+* LED szalag:
+* Hőmérséklet szenzor:
