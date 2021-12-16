@@ -18,3 +18,10 @@ Kiegészítők:
 
 ### Slave Arduino
 ![slave schema](https://github.com/baboskristof/Okos-Otthon-Rendszer/blob/main/Slave-arduino/schema_bb.png)
+
+# Szoftver használata
+A szoftver kezelése nagyon egyszerű felhasználóként, hiszen minden program automatikusan elindul. Nekünk csak annyi a dolgunk, hogy megkeressük a Raspberry Pi IP-címét (ezt a router DHCP listájában találjuk meg), és a böngészőnk címsorába beírjuk, hogy `[ip-cím]:5000`. Ekkor betöltődik a kezdőképernyő, ahol vezérelni tudjuk a különböző eszközeinket **(2)**, megtekinthetjük az automatikusan frissülő hőmérséklet szenzor által mért adatot **(3)** illetve a dinamikusan változó energia fogyasztásunkat **(1)**.  
+
+A rendszer automatikusan küld egy e-mailt, ha az egyik eszköz túl hosszú ideig van bekapcsolva. Ezt fejlesztőként a programban lehet állítani, hogy mely eszközökre legyen érvényes, és mennyi idő után küldjön üzenetet.  
+
+![website](https://github.com/baboskristof/Okos-Otthon-Rendszer/blob/main/Website/Designs/example.png)
