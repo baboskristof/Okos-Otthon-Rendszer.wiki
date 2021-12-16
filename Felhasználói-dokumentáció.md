@@ -13,5 +13,8 @@ Kiegészítők:
 ## A programokkal működő kapcsolási rajzok
 ### Master Arduino
 ![master schema](https://github.com/baboskristof/Okos-Otthon-Rendszer/blob/main/Master-arduino/schema_bb.png)
+
+***
+
 ### Slave Arduino
 ![slave schema](https://github.com/baboskristof/Okos-Otthon-Rendszer/blob/main/Slave-arduino/schema_bb.png)
