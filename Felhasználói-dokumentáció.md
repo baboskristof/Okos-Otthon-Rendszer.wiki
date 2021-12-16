@@ -10,5 +10,8 @@ Kiegészítők:
 * LED szalag: Nagyobb tejesítményű LED szalagnál külön tápellátást kell biztosítani. Ezen kívül fontos odafigyelni, hogy az Arduino 5V-os feszültséget ad le, és sok LED 12V-os!
 * Hőmérséklet szenzor: A megadott pin-be csatlakoztatás után automatikusan működik.
 
-## A programmal működő kapcsolási rajz
-
+## A programokkal működő kapcsolási rajzok
+# Master Arduino
+![master schema](https://github.com/baboskristof/Okos-Otthon-Rendszer/blob/main/Master-arduino/schema_bb.png)
+# Slave Arduino
+![slave schema](https://github.com/baboskristof/Okos-Otthon-Rendszer/blob/main/Slave-arduino/schema_bb.png)
